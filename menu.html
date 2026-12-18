@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: #1e1e1e; /* dark grey */
+      color: white;
+      width: 240px;
+    }
+
+    /* Header bar */
+    header {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      background: #2a2a2a; /* lighter dark grey */
+      border-bottom: 1px solid #333;
+    }
+
+    header img {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+    }
+
+    header h1 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: block;
+      width: calc(100% - 20px);
+      margin: 12px auto;
+      padding: 10px;
+      font-size: 14px;
+      text-align: center;
+      border: none;
+      border-radius: 8px;
+      background: #5CA8E6; /* accent blue */
+      color: white;
+      cursor: pointer;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #4c97d6;
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icon.png" alt="Logo">
+    <h1>Tiny Window</h1>
+  </header>
+
+  <button class="btn" id="pipBtn">Picture in Picture</button>
+  <button class="btn" id="minimalBtn">Mini Window</button>
+
+  <script src="menu.js"></script>
+</body>
+</html>
